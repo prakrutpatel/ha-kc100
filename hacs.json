@@ -1,0 +1,5 @@
+{
+  "name": "ha-kc100",
+  "homeassistant": "2026.11.0",
+  "persistent_directory": "userfiles"
+}
